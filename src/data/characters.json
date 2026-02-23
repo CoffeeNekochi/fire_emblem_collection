@@ -1,0 +1,34 @@
+{
+  "characters": [
+    {
+      "id": "eirika",
+      "name": "Eirika",
+      "portraitUrl": "https://via.placeholder.com/150",
+      "tier": "base",
+      "classes": { "initial": "领主(女)", "promotions": ["大领主(女)"] },
+      "baseStats": { "lv": 1, "hp": 16, "str": 4, "skl": 8, "spd": 9, "lck": 5, "def": 3, "res": 1, "con": 5 },
+      "growthRates": { "hp": 0.70, "str": 0.40, "skl": 0.60, "spd": 0.60, "lck": 0.60, "def": 0.30, "res": 0.30 },
+      "evaluation": "女主角，成长率高的惊人（全角色第二位，第一是龙女），30％的守备成长更是素早型角色中少见的亮点。"
+    },
+    {
+      "id": "vanessa",
+      "name": "Vanessa",
+      "portraitUrl": "https://via.placeholder.com/150",
+      "tier": "base",
+      "classes": { "initial": "ペガサスナイト", "promotions": ["ファルコンナイト", "ワイバーンナイト(女)"] },
+      "baseStats": { "lv": 1, "hp": 17, "str": 5, "skl": 7, "spd": 12, "lck": 4, "def": 6, "res": 5, "con": 5 },
+      "growthRates": { "hp": 0.50, "str": 0.35, "skl": 0.55, "spd": 0.60, "lck": 0.50, "def": 0.20, "res": 0.30 },
+      "evaluation": "村姑飞马。很传统的飞马，除了hp 守备低下，其它能力都在水准之上。"
+    },
+    {
+      "id": "cormag",
+      "name": "Cormag",
+      "portraitUrl": "https://via.placeholder.com/150",
+      "tier": "base",
+      "classes": { "initial": "ドラゴンナイト(男)", "promotions": ["ワイバーンナイト(男)", "ドラゴンマスター(男)"] },
+      "baseStats": { "lv": 9, "hp": 29, "str": 13, "skl": 8, "spd": 10, "lck": 3, "def": 12, "res": 1, "con": 11 },
+      "growthRates": { "hp": 0.85, "str": 0.55, "skl": 0.40, "spd": 0.45, "lck": 0.35, "def": 0.25, "res": 0.15 },
+      "evaluation": "我方唯一的龙骑。初期能力很高，成长率除了运和魔防外都不错。"
+    }
+  ]
+}
